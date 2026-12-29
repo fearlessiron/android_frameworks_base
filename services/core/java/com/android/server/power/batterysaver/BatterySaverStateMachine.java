@@ -410,7 +410,7 @@ public class BatterySaverStateMachine {
         final boolean isStickyAutoDisableEnabled = getGlobalSetting(
                 Settings.Global.LOW_POWER_MODE_STICKY_AUTO_DISABLE_ENABLED, 1) != 0;
         final int stickyAutoDisableThreshold = getGlobalSetting(
-                Settings.Global.LOW_POWER_MODE_STICKY_AUTO_DISABLE_LEVEL, 90);
+                Settings.Global.LOW_POWER_MODE_STICKY_AUTO_DISABLE_LEVEL, 70);
 
         setSettingsLocked(lowPowerModeEnabled, lowPowerModeEnabledSticky,
                 lowPowerModeTriggerLevel,
